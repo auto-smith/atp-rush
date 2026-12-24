@@ -2,6 +2,8 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<!-- Only this site's own files may run or load. Anything injected into the page is blocked. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'">
 <title>ATP Rush</title>
 <meta name="description" content="A quick biochemistry revision game: metabolism, one level at a time.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
